@@ -1313,17 +1313,17 @@ def press_image(key, url, out, title, caption, credit, meta, page, alt, maxw=110
 def roman_fornax(key):
     return press_image(key, ROMAN_REL + "STScI-01M90ZZTSTZEH4SZN6SVCJZVN4.jpg/jcr:content/renditions/2000x1321.jpg", "roman-wfi-image.jpg",
         "WFI : la radiogalaxie Fornax A (NGC 1316) et la spirale NGC 1317",
-        "Image de première lumière publiée le 7 décembre 2026. Au centre, Fornax A, galaxie lenticulaire entourée de coquilles d'étoiles laissées par d'anciennes fusions ; à droite, la spirale barrée NGC 1317. Les deux sont à environ 65 millions d'années-lumière. Un seul champ du WFI, 9 heures de pose. Couleurs attribuées aux filtres infrarouges : F062 en bleu, F158 en vert, F213 en rouge.",
+        "Image de première lumière publiée le 7 décembre 2026. Au centre, Fornax A, galaxie lenticulaire entourée de coquilles d'étoiles laissées par d'anciennes fusions ; en haut à gauche, la spirale barrée NGC 1317. Les zones noires sur les bords sont hors du champ observé. Les deux sont à environ 65 millions d'années-lumière. Un seul champ du WFI, 9 heures de pose. Couleurs attribuées aux filtres infrarouges : F062 en bleu, F158 en vert, F213 en rouge.",
         ROMAN_CREDIT + ", A. Pagan, J. DePasquale (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA Goddard)",
         [["Publication", "7 décembre 2026, images de première lumière"], ["Instrument", "WFI (Wide Field Instrument)"], ["Cible", "Fornax A (NGC 1316) et NGC 1317"],
          ["Filtres", "F062 en bleu, F158 en vert, F213 en rouge, F146 pour la luminance"], ["Pose", "9 heures, un seul champ"]],
         "https://science.nasa.gov/asset/roman/fornax-a/",
-        "Champ d'étoiles et de galaxies lointaines sur fond noir. Au centre, une grande galaxie elliptique laiteuse, entourée de halos et de coquilles d'étoiles pâles ; à sa droite, une galaxie spirale plus petite, vue de face, avec une barre et un anneau.")
+        "Champ d'étoiles et de galaxies lointaines sur fond noir. Au centre, une grande galaxie elliptique laiteuse, entourée de halos et de coquilles d'étoiles pâles ; en haut à sa gauche, une galaxie spirale plus petite, vue de face, entourée d'un anneau.")
 
 def roman_carina(key):
     return press_image(key, ROMAN_REL + "STScI-01M9127D0NP9VQR3GVYXKY7AYM.jpg/jcr:content/renditions/2000x1244.jpg", "roman-wfi.jpg",
         "WFI : le complexe de la nébuleuse de la Carène",
-        "Image de première lumière publiée le 7 décembre 2026 : mosaïque de trois champs du WFI, assemblée en 9 heures, d'environ 1,4° × 0,8°. Plus de deux millions d'étoiles ; au centre, la bulle Gum 31 creusée par des étoiles massives. L'infrarouge traverse une partie de la poussière qui masque la région en lumière visible. Couleurs : F062 et F087 en bleu, F106 et F129 en vert, F158, F184 et F213 en rouge.",
+        "Image de première lumière publiée le 7 décembre 2026 : mosaïque de trois champs du WFI, assemblée en 9 heures, d'environ 1,4° × 0,8°. Plus de deux millions d'étoiles ; au centre, la bulle Gum 31 creusée par des étoiles massives. L'infrarouge traverse une partie de la poussière qui masque la région en lumière visible. Les zones noires sur les bords sont hors du champ observé. Couleurs : F062 et F087 en bleu, F106 et F129 en vert, F158, F184 et F213 en rouge.",
         ROMAN_CREDIT + ", J. DePasquale, A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA Goddard)",
         [["Publication", "7 décembre 2026, images de première lumière"], ["Instrument", "WFI (Wide Field Instrument)"], ["Cible", "complexe de la nébuleuse de la Carène, bulle Gum 31"],
          ["Filtres", "F062 + F087 en bleu, F106 + F129 en vert, F158 + F184 + F213 en rouge"], ["Champ", "≈ 1,4° × 0,8°, mosaïque de trois champs"], ["Pose", "9 heures pour la mosaïque"]],

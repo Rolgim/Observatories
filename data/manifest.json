@@ -1806,11 +1806,11 @@
    ]
   ],
   "url": "https://science.nasa.gov/asset/roman/fornax-a/",
-  "caption": "Image de première lumière publiée le 7 décembre 2026. Au centre, Fornax A, galaxie lenticulaire entourée de coquilles d'étoiles laissées par d'anciennes fusions ; à droite, la spirale barrée NGC 1317. Les deux sont à environ 65 millions d'années-lumière. Un seul champ du WFI, 9 heures de pose. Couleurs attribuées aux filtres infrarouges : F062 en bleu, F158 en vert, F213 en rouge.",
+  "caption": "Image de première lumière publiée le 7 décembre 2026. Au centre, Fornax A, galaxie lenticulaire entourée de coquilles d'étoiles laissées par d'anciennes fusions ; en haut à gauche, la spirale barrée NGC 1317. Les zones noires sur les bords sont hors du champ observé. Les deux sont à environ 65 millions d'années-lumière. Un seul champ du WFI, 9 heures de pose. Couleurs attribuées aux filtres infrarouges : F062 en bleu, F158 en vert, F213 en rouge.",
   "credit": "NASA, STScI, Caltech/IPAC, A. Pagan, J. DePasquale (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA Goddard)",
   "fetched": "2026-12-10",
   "press": true,
-  "alt": "Champ d'étoiles et de galaxies lointaines sur fond noir. Au centre, une grande galaxie elliptique laiteuse, entourée de halos et de coquilles d'étoiles pâles ; à sa droite, une galaxie spirale plus petite, vue de face, avec une barre et un anneau."
+  "alt": "Champ d'étoiles et de galaxies lointaines sur fond noir. Au centre, une grande galaxie elliptique laiteuse, entourée de halos et de coquilles d'étoiles pâles ; en haut à sa gauche, une galaxie spirale plus petite, vue de face, entourée d'un anneau."
  },
  "roman/wfi": {
   "type": "image",
@@ -1861,7 +1861,7 @@
    ]
   ],
   "url": "https://science.nasa.gov/asset/roman/carina-nebula-complex/",
-  "caption": "Image de première lumière publiée le 7 décembre 2026 : mosaïque de trois champs du WFI, assemblée en 9 heures, d'environ 1,4° × 0,8°. Plus de deux millions d'étoiles ; au centre, la bulle Gum 31 creusée par des étoiles massives. L'infrarouge traverse une partie de la poussière qui masque la région en lumière visible. Couleurs : F062 et F087 en bleu, F106 et F129 en vert, F158, F184 et F213 en rouge.",
+  "caption": "Image de première lumière publiée le 7 décembre 2026 : mosaïque de trois champs du WFI, assemblée en 9 heures, d'environ 1,4° × 0,8°. Plus de deux millions d'étoiles ; au centre, la bulle Gum 31 creusée par des étoiles massives. L'infrarouge traverse une partie de la poussière qui masque la région en lumière visible. Les zones noires sur les bords sont hors du champ observé. Couleurs : F062 et F087 en bleu, F106 et F129 en vert, F158, F184 et F213 en rouge.",
   "credit": "NASA, STScI, Caltech/IPAC, J. DePasquale, A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA Goddard)",
   "fetched": "2026-12-10",
   "press": true,
