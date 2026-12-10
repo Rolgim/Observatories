@@ -35,5 +35,5 @@ jobs:
           git add data
           git diff --cached --quiet && echo "Rien de nouveau" && exit 0
           git commit -m "Données réelles : mise à jour des aperçus"
-          git pull --rebase origin main
+          git pull --rebase origin "${{ github.ref_name }}"   # main d'habitude ; la branche d'une PR quand on lance le workflow dessus
           git push

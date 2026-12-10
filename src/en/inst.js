@@ -144,7 +144,7 @@ EN_INST.euclid = {
   }
 };
 EN_INST.roman = {
-  summary:"Two instruments behind a 2.4 m telescope: a near-infrared wide-field camera (WFI), which also does slitless spectroscopy, and a demonstration coronagraph. Roman was launched on 30 August 2026; no science data are public yet, the first images being expected in early 2027. All data will be public as soon as they are processed.",
+  summary:"Two instruments behind a 2.4 m telescope: a near-infrared wide-field camera (WFI), which also does slitless spectroscopy, and a demonstration coronagraph. Roman was launched on 30 August 2026; its first images were released on 7 December 2026, earlier than the announced early 2027. All data will be public as soon as they are processed.",
   archives:[["MAST, Roman archive","Official archive for the telescope's products (images, spectra, catalogues), at STScI."],["RomanDocs (STScI)","Documentation of the instruments, surveys and data products."],["Science Support Center (IPAC)","Coronagraph and survey support."]],
   instruments:{
     wfi:{ kind:"Wide-field IR imager and spectrometer",
@@ -153,7 +153,7 @@ EN_INST.roman = {
       specs:[["Detectors", "18 HgCdTe Teledyne H4RG-10 · 4096 × 4096 px · 10 µm pixels"], ["Mosaic", "6 × 3 detectors · ≈ 300 Mpx"], ["Sampling", "0.11″ per pixel"], ["Field", "0.8° × 0.4° · 0.281 deg² excluding gaps"], ["Imaging range", "0.48–2.3 µm, 8 filters"], ["Grism", "1.00–1.93 µm · R ≈ 461 × λ (µm)"], ["Prism", "0.75–1.80 µm · R from 80 to 180"], ["Detector temperature", "89.5 K"]],
       filtersTitle:"Filters and dispersers (centre ± half-width)",
       products:[["Level 1 (L1)","detector ramps, uncalibrated"],["Level 2 (L2)","calibrated image of each exposure"],["Level 3 (L3)","combination of the exposures of one visit"],["Level 4 (L4)","source catalogues per filter"],["Level 5 (L5)","community-contributed products"]],
-      example:{ title:"Planned product levels for the WFI", caption:"Hierarchy announced by STScI; no science product has been released yet.", text:
+      example:{ title:"Planned product levels for the WFI", caption:"Hierarchy announced by STScI. The first-light images below are colour composites made for the public, not products of these levels.", text:
 "L1  detector ramps (successive reads, uncalibrated)\nL2  calibrated image of one exposure  → STScI RomanCal pipeline\nL3  combination of one visit\nL4  source catalogue, one per filter\nL5  community products\n\nDistribution: MAST · online analysis: Roman Research Nexus" },
       notes:["All data will be public, with no proprietary period, whether from the large community surveys or from general astrophysics programmes.","The very broad F146 filter is for the Galactic bulge survey: it collects as much light as possible to follow the brightness of millions of stars."],
       docs:["WFI, technical data (NASA)","RomanDocs, WFI"] },
