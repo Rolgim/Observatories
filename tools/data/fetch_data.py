@@ -1330,15 +1330,6 @@ def roman_carina(key):
         "https://science.nasa.gov/asset/roman/carina-nebula-complex/",
         "Large panorama semé de millions d'étoiles. Des nuages de poussière brun-rouge et de gaz bleuté dessinent, au centre, une grande bulle creuse entourée de piliers et de falaises sombres.")
 
-def roman_cgi(key):
-    return press_image(key, "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/date-issues/STScI-01M8A2TP4JE1WHEJZPVT50JSZ6.jpg?w=1024&fit=clip", "roman-cgi-image.jpg",
-        "Coronographe : l'étoile Beta Carinae éteinte",
-        "Image tirée de la démonstration publiée le 7 décembre 2026 : masques et miroirs déformables du coronographe bloquent plus de 99,9999 % de la lumière de Beta Carinae (Miaplacidus), à 113 années-lumière, en creusant une zone sombre autour d'elle. C'est un essai technique : aucune planète n'est connue autour de cette étoile.",
-        "NASA, JPL, Caltech/IPAC, STScI, G. Ruane, J. Seo (JPL)",
-        [["Publication", "7 décembre 2026, images de première lumière"], ["Instrument", "Coronographe (CGI)"], ["Cible", "Beta Carinae (Miaplacidus)"]],
-        "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae",
-        "Vue du coronographe : la lumière de l'étoile, cachée au centre, est éteinte, et il ne reste autour qu'une zone sombre et un faible résidu de lumière diffusée.", maxw=1024)
-
 LMC_ASTRO = (80.489, -69.499)  # champ d'étalonnage astrométrique de JWST dans le Grand Nuage de Magellan
 RECIPES = {
     "hubble/wfc3": lambda k: mast_image(k, "HST", ["WFC3/UVIS", "WFC3/IR"], *M83, name="La galaxie spirale M83", expect="M83", about="Une région de la galaxie spirale M83."),
@@ -1369,7 +1360,7 @@ RECIPES = {
     "spitzer/irac": spitzer_irac, "spitzer/mips": spitzer_mips, "fermi/lat": fermi_lat, "fermi/gbm": fermi_gbm,
     "chandra/acis": lambda k: chandra_image(k, [114], "Cassiopée A", CAS_A),
     "chandra/hrc": chandra_hrc,
-    "roman/wfi:image": roman_fornax, "roman/wfi": roman_carina, "roman/cgi:image": roman_cgi,
+    "roman/wfi:image": roman_fornax, "roman/wfi": roman_carina,
     "chandra/hetg:spectre": lambda k: chandra_grating(k, 1318, 2, 2, 25, 4, "Spectre HETG de l'étoile Capella",
                                                       CAPELLA + " Chaque pic est une raie d'émission ; leur finesse permet de mesurer température et densité du gaz."),
     "chandra/letg:spectre": lambda k: chandra_grating(k, 1248, 3, 5, 175, 8, "Spectre LETG de l'étoile Capella",
