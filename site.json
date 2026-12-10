@@ -42,5 +42,18 @@
     "looks.js",
     "socle:launchlinks.js",
     "app.js"
-  ]
+  ],
+  "timeline": {
+    "kind": [
+      "observatoires spatiaux",
+      "space observatories"
+    ],
+    "js": [
+      "lang.js",
+      "@registry",
+      "data-fleet.js",
+      "en/tele.js",
+      "timeline.js"
+    ]
+  }
 }

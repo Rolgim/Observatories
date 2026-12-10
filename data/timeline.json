@@ -1,0 +1,610 @@
+{
+ "version": 1,
+ "site": "Observatories",
+ "title": {
+  "fr": "Observatoires en orbite",
+  "en": "Observatories in orbit"
+ },
+ "kind": {
+  "fr": "observatoires spatiaux",
+  "en": "space observatories"
+ },
+ "url": "https://rolgim.github.io/Observatories/",
+ "mark": "#FFD21F",
+ "targets": {
+  "sun": {
+   "fr": "Soleil",
+   "en": "Sun"
+  },
+  "mercury": {
+   "fr": "Mercure",
+   "en": "Mercury"
+  },
+  "venus": {
+   "fr": "Vénus",
+   "en": "Venus"
+  },
+  "earth": {
+   "fr": "Terre",
+   "en": "Earth"
+  },
+  "moon": {
+   "fr": "Lune",
+   "en": "Moon"
+  },
+  "mars": {
+   "fr": "Mars",
+   "en": "Mars"
+  },
+  "jupiter": {
+   "fr": "Jupiter",
+   "en": "Jupiter"
+  },
+  "saturn": {
+   "fr": "Saturne",
+   "en": "Saturn"
+  },
+  "titan": {
+   "fr": "Titan",
+   "en": "Titan"
+  },
+  "universe": {
+   "fr": "Univers (astronomie)",
+   "en": "Universe (astronomy)"
+  },
+  "orbit": {
+   "fr": "Orbite terrestre (vols habités)",
+   "en": "Earth orbit (crewed flights)"
+  },
+  "space": {
+   "fr": "Accès à l'espace (lanceurs)",
+   "en": "Access to space (launchers)"
+  }
+ },
+ "agencies": {
+  "CNES": "CNES",
+  "CSA": {
+   "fr": "ASC (Canada)",
+   "en": "CSA (Canada)"
+  },
+  "ESA": "ESA",
+  "JAXA": "JAXA",
+  "NASA": "NASA"
+ },
+ "items": [
+  {
+   "id": "hubble",
+   "route": "hubble",
+   "name": "Hubble Space Telescope",
+   "short": "Hubble",
+   "start": "1990-04-24",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA"
+   ],
+   "agency": "NASA / ESA",
+   "src": {
+    "t": "Hubble Space Telescope, Facts",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/hubble/overview/"
+   },
+   "events": []
+  },
+  {
+   "id": "cgro",
+   "route": "cgro",
+   "name": "Compton Gamma Ray Observatory",
+   "short": "Compton",
+   "start": "1991-04-05",
+   "end": "2000-06-04",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA, avec des partenaires européens pour COMPTEL",
+    "en": "NASA, with European partners for COMPTEL"
+   },
+   "src": {
+    "t": "Mission and Spacecraft Library, GRO",
+    "p": "NASA JPL",
+    "u": "https://space.jpl.nasa.gov/msl/QuickLooks/groQL.html"
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Compton Gamma Ray Observatory",
+     "p": "Wikipédia (en anglais)",
+     "u": "https://en.wikipedia.org/wiki/Compton_Gamma_Ray_Observatory"
+    },
+    "en": {
+     "t": "Compton Gamma Ray Observatory (Wikipedia)",
+     "p": "Wikipédia (en anglais)",
+     "u": "https://en.wikipedia.org/wiki/Compton_Gamma_Ray_Observatory"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "chandra",
+   "route": "chandra",
+   "name": "Chandra X-ray Observatory",
+   "short": "Chandra",
+   "start": "1999-07-23",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA, exploité par le Smithsonian Astrophysical Observatory",
+    "en": "NASA, operated by the Smithsonian Astrophysical Observatory"
+   },
+   "src": {
+    "t": "Chandra Mission Milestones",
+    "p": "Chandra X-ray Center",
+    "u": "https://chandra.harvard.edu/about/mission_milestones.html"
+   },
+   "events": []
+  },
+  {
+   "id": "xmm",
+   "route": "xmm",
+   "name": "XMM-Newton",
+   "short": "XMM-Newton",
+   "start": "1999-12-10",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": "ESA",
+   "src": {
+    "t": "XMM-Newton factsheet",
+    "p": "ESA",
+    "u": "https://www.esa.int/Science_Exploration/Space_Science/XMM-Newton/XMM-Newton_factsheet"
+   },
+   "events": []
+  },
+  {
+   "id": "wmap",
+   "route": "wmap",
+   "name": "Wilkinson Microwave Anisotropy Probe",
+   "short": "WMAP",
+   "start": "2001-06-30",
+   "end": "2010-08-19",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (Goddard), avec l'université de Princeton",
+    "en": "NASA (Goddard), with Princeton University"
+   },
+   "src": {
+    "t": "WMAP overview",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/wmap/wmap-overview/"
+   },
+   "endSrc": {
+    "t": "WMAP overview",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/wmap/wmap-overview/"
+   },
+   "events": []
+  },
+  {
+   "id": "integral",
+   "route": "integral",
+   "name": "International Gamma-Ray Astrophysics Laboratory",
+   "short": "INTEGRAL",
+   "start": "2002-10-17",
+   "end": "2025-02-28",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "ESA",
+    "CNES"
+   ],
+   "agency": {
+    "fr": "ESA, avec la Russie et les États-Unis ; spectromètre SPI sous maîtrise d'œuvre du CNES",
+    "en": "ESA, with Russia and the United States; SPI spectrometer with CNES as prime contractor"
+   },
+   "src": {
+    "t": "INTEGRAL fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/integral/-/47360-fact-sheet"
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Mission accomplished for Integral, ESA's gamma-ray telescope (28 février 2025)",
+     "p": "ESA",
+     "u": "https://www.esa.int/Science_Exploration/Space_Science/Integral/Mission_accomplished_for_Integral_ESA_s_gamma-ray_telescope"
+    },
+    "en": {
+     "t": "Mission accomplished for Integral, ESA's gamma-ray telescope (28 February 2025)",
+     "p": "ESA",
+     "u": "https://www.esa.int/Science_Exploration/Space_Science/Integral/Mission_accomplished_for_Integral_ESA_s_gamma-ray_telescope"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "spitzer",
+   "route": "spitzer",
+   "name": "Spitzer Space Telescope",
+   "short": "Spitzer",
+   "start": "2003-08-25",
+   "end": "2020-01-30",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": "NASA (JPL, Caltech)",
+   "src": {
+    "t": "Spitzer Space Telescope, Quick Facts",
+    "p": "NASA JPL",
+    "u": "https://www.jpl.nasa.gov/news/press_kits/spitzer/quick-facts"
+   },
+   "endSrc": {
+    "t": "Spitzer Mission Overview",
+    "p": "IRSA (Caltech/IPAC)",
+    "u": "https://irsa.ipac.caltech.edu/data/SPITZER/docs/spitzermission/missionoverview"
+   },
+   "events": []
+  },
+  {
+   "id": "swift",
+   "route": "swift",
+   "name": "Neil Gehrels Swift Observatory",
+   "short": "Swift",
+   "start": "2004-11-20",
+   "end": "2026-10-20",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA, avec l'Italie et le Royaume-Uni ; opérations à Penn State",
+    "en": "NASA, with Italy and the United Kingdom; operations at Penn State"
+   },
+   "src": {
+    "fr": {
+     "t": "Neil Gehrels Swift Observatory",
+     "p": "Wikipédia (en anglais)",
+     "u": "https://en.wikipedia.org/wiki/Neil_Gehrels_Swift_Observatory"
+    },
+    "en": {
+     "t": "Neil Gehrels Swift Observatory (Wikipedia)",
+     "p": "Wikipédia (en anglais)",
+     "u": "https://en.wikipedia.org/wiki/Neil_Gehrels_Swift_Observatory"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "NASA's Swift Mission Ends (23 octobre 2026)",
+     "p": "NASA Science",
+     "u": "https://science.nasa.gov/missions/swift/nasas-swift-mission-ends/"
+    },
+    "en": {
+     "t": "NASA's Swift Mission Ends (23 October 2026)",
+     "p": "NASA Science",
+     "u": "https://science.nasa.gov/missions/swift/nasas-swift-mission-ends/"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "fermi",
+   "route": "fermi",
+   "name": "Fermi Gamma-ray Space Telescope",
+   "short": "Fermi",
+   "start": "2008-06-11",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA et département de l'Énergie des États-Unis, avec la France, l'Allemagne, l'Italie, le Japon et la Suède",
+    "en": "NASA and the U.S. Department of Energy, with France, Germany, Italy, Japan and Sweden"
+   },
+   "src": {
+    "fr": {
+     "t": "Fermi Gamma-ray Space Telescope, fiche de mission",
+     "p": "NASA Goddard",
+     "u": "https://imagine.gsfc.nasa.gov/educators/programs/fermi/multimedia/docs/fermi_fact_sheet.pdf"
+    },
+    "en": {
+     "t": "Fermi Gamma-ray Space Telescope, mission fact sheet",
+     "p": "NASA Goddard",
+     "u": "https://imagine.gsfc.nasa.gov/educators/programs/fermi/multimedia/docs/fermi_fact_sheet.pdf"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "kepler",
+   "route": "kepler",
+   "name": "Kepler Space Telescope",
+   "short": "Kepler",
+   "start": "2009-03-07",
+   "end": "2018-10-30",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA (Ames, JPL), construit par Ball Aerospace",
+    "en": "NASA (Ames, JPL), built by Ball Aerospace"
+   },
+   "src": {
+    "t": "Kepler / K2, In Depth",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/kepler/in-depth/"
+   },
+   "endSrc": {
+    "t": "Kepler / K2, In Depth",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/kepler/in-depth/"
+   },
+   "events": []
+  },
+  {
+   "id": "herschel",
+   "route": "herschel",
+   "name": "Herschel Space Observatory",
+   "short": "Herschel",
+   "start": "2009-05-14",
+   "end": "2013-04-29",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA, avec la NASA ; instruments de consortiums européens",
+    "en": "ESA, with NASA; instruments from European consortia"
+   },
+   "src": {
+    "t": "Herschel fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/herschel/47356-fact-sheet"
+   },
+   "endSrc": {
+    "t": "Herschel fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/herschel/47356-fact-sheet"
+   },
+   "events": []
+  },
+  {
+   "id": "planck",
+   "route": "planck",
+   "name": "Planck",
+   "short": "Planck",
+   "start": "2009-05-14",
+   "end": "2013-10-23",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA ; HFI dirigé par l'IAS (Orsay, France), LFI par l'Italie",
+    "en": "ESA; HFI led by the IAS (Orsay, France), LFI by Italy"
+   },
+   "src": {
+    "t": "Planck fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/planck/-/47365-fact-sheet"
+   },
+   "endSrc": {
+    "t": "Planck fact sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/planck/-/47365-fact-sheet"
+   },
+   "events": []
+  },
+  {
+   "id": "gaia",
+   "route": "gaia",
+   "name": "Gaia",
+   "short": "Gaia",
+   "start": "2013-12-19",
+   "end": "2025-01-15",
+   "status": "ended",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": "ESA",
+   "src": {
+    "t": "Gaia Fact Sheet",
+    "p": "ESA",
+    "u": "https://sci.esa.int/web/gaia/47354-fact-sheet"
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Gaia passivation (27 mars 2025)",
+     "p": "ESA Cosmos",
+     "u": "https://www.cosmos.esa.int/web/gaia/home/-/asset_publisher/wEXKCCPdRxv0/content/2025-03-27-gaia-passivation"
+    },
+    "en": {
+     "t": "Gaia passivation (27 March 2025)",
+     "p": "ESA Cosmos",
+     "u": "https://www.cosmos.esa.int/web/gaia/home/-/asset_publisher/wEXKCCPdRxv0/content/2025-03-27-gaia-passivation"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "tess",
+   "route": "tess",
+   "name": "Transiting Exoplanet Survey Satellite",
+   "short": "TESS",
+   "start": "2018-04-18",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA, mission dirigée par le MIT",
+    "en": "NASA, mission led by MIT"
+   },
+   "src": {
+    "t": "Winn 2024, The Transiting Exoplanet Survey Satellite",
+    "p": "arXiv:2410.12905",
+    "u": "https://arxiv.org/abs/2410.12905"
+   },
+   "events": []
+  },
+  {
+   "id": "cheops",
+   "route": "cheops",
+   "name": "CHaracterising ExOPlanet Satellite",
+   "short": "CHEOPS",
+   "start": "2019-12-18",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA et la Suisse, avec dix autres pays européens dont la France",
+    "en": "ESA and Switzerland, with ten other European countries including France"
+   },
+   "src": {
+    "t": "Benz et al. 2021, The CHEOPS mission, Experimental Astronomy 51, 109",
+    "p": "arXiv",
+    "u": "https://arxiv.org/abs/2009.11633"
+   },
+   "events": []
+  },
+  {
+   "id": "jwst",
+   "route": "jwst",
+   "name": "James Webb Space Telescope",
+   "short": "JWST",
+   "start": "2021-12-25",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA",
+    "CSA"
+   ],
+   "agency": {
+    "fr": "NASA / ESA / ASC",
+    "en": "NASA / ESA / CSA"
+   },
+   "src": {
+    "t": "Webb Fact Sheet",
+    "p": "NASA Science",
+    "u": "https://science.nasa.gov/mission/webb/fact-sheet"
+   },
+   "events": []
+  },
+  {
+   "id": "euclid",
+   "route": "euclid",
+   "name": "Euclid",
+   "short": "Euclid",
+   "start": "2023-07-01",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA (avec la NASA)",
+    "en": "ESA (with NASA)"
+   },
+   "src": {
+    "t": "Euclid Collaboration, Mellier et al. 2025, Euclid. I. Overview of the Euclid mission, A&A (arXiv:2405.13491)",
+    "p": "arXiv",
+    "u": "https://arxiv.org/abs/2405.13491"
+   },
+   "events": []
+  },
+  {
+   "id": "roman",
+   "route": "roman",
+   "name": "Nancy Grace Roman Space Telescope",
+   "short": "Roman",
+   "start": "2026-08-30",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "universe"
+   ],
+   "agencies": [
+    "NASA",
+    "ESA",
+    "CNES",
+    "JAXA"
+   ],
+   "agency": {
+    "fr": "NASA (avec l'ESA, la JAXA et le CNES)",
+    "en": "NASA (with ESA, JAXA and CNES)"
+   },
+   "src": {
+    "t": "NASA's Roman Space Telescope Launches on Mission to Probe Hidden Universe",
+    "p": "Sci.News",
+    "u": "https://www.sci.news/astronomy/roman-space-telescope-launch-15027.html"
+   },
+   "events": []
+  }
+ ]
+}
