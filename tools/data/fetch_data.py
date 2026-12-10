@@ -1289,6 +1289,56 @@ def planck_hfi(key):
         "Les mêmes variations de température que sur la carte de WMAP, mais avec une résolution trois fois meilleure, grâce aux bolomètres de HFI. Le long du plan de la Galaxie, où son émission ne peut être retirée parfaitement, il en reste quelques traces au milieu de la carte.",
         "ESA, Planck Collaboration", "IRSA (NASA/IPAC), Planck Legacy Archive", scale=1e6, unit="µK")
 
+# ---------------------------------------------------------------- Roman : premières images (7 décembre 2026)
+# Pas encore de produit scientifique distribué par MAST : on reprend les images de première lumière publiées par la NASA,
+# compositions en couleurs faites par le STScI et l'IPAC. Médias de la NASA : libres d'utilisation, crédit demandé
+# (https://www.nasa.gov/nasa-brand-center/images-and-media/). Légendes et filtres relus sur les pages de la NASA le 10 décembre 2026.
+ROMAN_REL = "https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/"
+ROMAN_CREDIT = "NASA, STScI, Caltech/IPAC"
+
+def press_image(key, url, out, title, caption, credit, meta, page, alt, maxw=1100):
+    from PIL import Image
+    r = requests.get(url, timeout=300, headers={"User-Agent": "observatories-site-data/1.0"}); r.raise_for_status()
+    im = Image.open(io.BytesIO(r.content)).convert("RGB")
+    if im.size[0] < 600:
+        raise RuntimeError(f"image trop petite : {im.size}")
+    src = im.size
+    im.thumbnail((maxw, maxw))
+    im.save(os.path.join(OUT, out), "JPEG", quality=86, optimize=True)
+    meta = [["Archive", "NASA Science, images de première lumière de Roman"]] + meta + [
+        ["Fichier d'origine", url.split("?")[0].split("/releases/")[-1]], ["Taille d'origine", f"{src[0]} × {src[1]} px"], ["Traitement", "réduction pour le site"]]
+    return dict(type="image", file=out, width=im.size[0], height=im.size[1], title=title, meta=meta, url=page,
+                caption=caption, credit=credit, fetched=TODAY, press=True, alt=alt)
+
+def roman_fornax(key):
+    return press_image(key, ROMAN_REL + "STScI-01M90ZZTSTZEH4SZN6SVCJZVN4.jpg/jcr:content/renditions/2000x1321.jpg", "roman-wfi-image.jpg",
+        "WFI : la radiogalaxie Fornax A (NGC 1316) et la spirale NGC 1317",
+        "Image de première lumière publiée le 7 décembre 2026. Au centre, Fornax A, galaxie lenticulaire entourée de coquilles d'étoiles laissées par d'anciennes fusions ; à droite, la spirale barrée NGC 1317. Les deux sont à environ 65 millions d'années-lumière. Un seul champ du WFI, 9 heures de pose. Couleurs attribuées aux filtres infrarouges : F062 en bleu, F158 en vert, F213 en rouge.",
+        ROMAN_CREDIT + ", A. Pagan, J. DePasquale (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA Goddard)",
+        [["Publication", "7 décembre 2026, images de première lumière"], ["Instrument", "WFI (Wide Field Instrument)"], ["Cible", "Fornax A (NGC 1316) et NGC 1317"],
+         ["Filtres", "F062 en bleu, F158 en vert, F213 en rouge, F146 pour la luminance"], ["Pose", "9 heures, un seul champ"]],
+        "https://science.nasa.gov/asset/roman/fornax-a/",
+        "Champ d'étoiles et de galaxies lointaines sur fond noir. Au centre, une grande galaxie elliptique laiteuse, entourée de halos et de coquilles d'étoiles pâles ; à sa droite, une galaxie spirale plus petite, vue de face, avec une barre et un anneau.")
+
+def roman_carina(key):
+    return press_image(key, ROMAN_REL + "STScI-01M9127D0NP9VQR3GVYXKY7AYM.jpg/jcr:content/renditions/2000x1244.jpg", "roman-wfi.jpg",
+        "WFI : le complexe de la nébuleuse de la Carène",
+        "Image de première lumière publiée le 7 décembre 2026 : mosaïque de trois champs du WFI, assemblée en 9 heures, d'environ 1,4° × 0,8°. Plus de deux millions d'étoiles ; au centre, la bulle Gum 31 creusée par des étoiles massives. L'infrarouge traverse une partie de la poussière qui masque la région en lumière visible. Couleurs : F062 et F087 en bleu, F106 et F129 en vert, F158, F184 et F213 en rouge.",
+        ROMAN_CREDIT + ", J. DePasquale, A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA Goddard)",
+        [["Publication", "7 décembre 2026, images de première lumière"], ["Instrument", "WFI (Wide Field Instrument)"], ["Cible", "complexe de la nébuleuse de la Carène, bulle Gum 31"],
+         ["Filtres", "F062 + F087 en bleu, F106 + F129 en vert, F158 + F184 + F213 en rouge"], ["Champ", "≈ 1,4° × 0,8°, mosaïque de trois champs"], ["Pose", "9 heures pour la mosaïque"]],
+        "https://science.nasa.gov/asset/roman/carina-nebula-complex/",
+        "Large panorama semé de millions d'étoiles. Des nuages de poussière brun-rouge et de gaz bleuté dessinent, au centre, une grande bulle creuse entourée de piliers et de falaises sombres.")
+
+def roman_cgi(key):
+    return press_image(key, "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/date-issues/STScI-01M8A2TP4JE1WHEJZPVT50JSZ6.jpg?w=1024&fit=clip", "roman-cgi-image.jpg",
+        "Coronographe : l'étoile Beta Carinae éteinte",
+        "Image tirée de la démonstration publiée le 7 décembre 2026 : masques et miroirs déformables du coronographe bloquent plus de 99,9999 % de la lumière de Beta Carinae (Miaplacidus), à 113 années-lumière, en creusant une zone sombre autour d'elle. C'est un essai technique : aucune planète n'est connue autour de cette étoile.",
+        "NASA, JPL, Caltech/IPAC, STScI, G. Ruane, J. Seo (JPL)",
+        [["Publication", "7 décembre 2026, images de première lumière"], ["Instrument", "Coronographe (CGI)"], ["Cible", "Beta Carinae (Miaplacidus)"]],
+        "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae",
+        "Vue du coronographe : la lumière de l'étoile, cachée au centre, est éteinte, et il ne reste autour qu'une zone sombre et un faible résidu de lumière diffusée.", maxw=1024)
+
 LMC_ASTRO = (80.489, -69.499)  # champ d'étalonnage astrométrique de JWST dans le Grand Nuage de Magellan
 RECIPES = {
     "hubble/wfc3": lambda k: mast_image(k, "HST", ["WFC3/UVIS", "WFC3/IR"], *M83, name="La galaxie spirale M83", expect="M83", about="Une région de la galaxie spirale M83."),
@@ -1319,6 +1369,7 @@ RECIPES = {
     "spitzer/irac": spitzer_irac, "spitzer/mips": spitzer_mips, "fermi/lat": fermi_lat, "fermi/gbm": fermi_gbm,
     "chandra/acis": lambda k: chandra_image(k, [114], "Cassiopée A", CAS_A),
     "chandra/hrc": chandra_hrc,
+    "roman/wfi:image": roman_fornax, "roman/wfi": roman_carina, "roman/cgi:image": roman_cgi,
     "chandra/hetg:spectre": lambda k: chandra_grating(k, 1318, 2, 2, 25, 4, "Spectre HETG de l'étoile Capella",
                                                       CAPELLA + " Chaque pic est une raie d'émission ; leur finesse permet de mesurer température et densité du gaz."),
     "chandra/letg:spectre": lambda k: chandra_grating(k, 1248, 3, 5, 175, 8, "Spectre LETG de l'étoile Capella",
