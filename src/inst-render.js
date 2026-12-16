@@ -224,17 +224,18 @@ var InstrumentsUI = (function(){
     var a = (m.meta[0] || [])[1] || '';
     if (/Gaia Archive|Euclid|XMM-Newton Science Archive|Herschel Science Archive|Planck Legacy Archive/.test(a))
       return { t:'Licence CC BY-NC 3.0 IGO (archives scientifiques de l\'ESA)', u:'https://www.cosmos.esa.int/web/esdc/terms-and-conditions' };
+    if (m.press) return { t:'Image de la NASA, libre d\'utilisation ; crédit demandé', u:'https://www.nasa.gov/nasa-brand-center/images-and-media/' };
     if (/MAST/.test(a)) return { t:'Sans droit d\'auteur revendiqué par le STScI ; crédit demandé', u:'https://www.stsci.edu/copyright' };
     return { t:'Données de la NASA, libres d\'utilisation ; crédit demandé', u:'https://www.nasa.gov/nasa-brand-center/images-and-media/' };
   }
   function realBlock(m){
     var body = m.type === 'image'
-      ? '<img class="real-img" src="data/'+esc(m.file)+'" width="'+m.width+'" height="'+m.height+'" loading="lazy" alt="'+esc(m.title)+'">'
+      ? '<img class="real-img" src="data/'+esc(m.file)+'" width="'+m.width+'" height="'+m.height+'" loading="lazy" alt="'+esc(m.alt || m.title)+'">'
       : '<div data-real-plot="'+esc(m.file)+'"><div class="cap">Chargement des mesures…</div></div>';
     return '<div class="real-item"><div class="ex-head"><span class="ex-title">'+esc(m.title)+'</span><span class="tag real">données réelles</span></div>' + body +
-      '<div class="cap">'+esc(m.caption)+(m.type === 'image' && /MAST/.test(m.meta[0][1]) ? ' Les zones blanches sont hors du champ observé.' : '')+' Crédit : '+esc(m.credit)+'. Récupéré dans l\'archive le '+esc(m.fetched.split('-').reverse().join('/'))+'. <a href="'+esc(rights(m).u)+'" target="_blank" rel="noopener">'+esc(rights(m).t)+'</a>.</div>' +
+      '<div class="cap">'+esc(m.caption)+(m.type === 'image' && /MAST/.test(m.meta[0][1]) ? ' Les zones blanches sont hors du champ observé.' : '')+' Crédit : '+esc(m.credit)+'. '+(m.press ? 'Récupéré sur le site de la NASA le ' : 'Récupéré dans l\'archive le ')+esc(m.fetched.split('-').reverse().join('/'))+'. <a href="'+esc(rights(m).u)+'" target="_blank" rel="noopener">'+esc(rights(m).t)+'</a>.</div>' +
       '<details class="real-meta"><summary>Provenance et traitement</summary>' + table(m.meta) +
-      '<div class="lnks"><a class="lnk" href="'+esc(m.url)+'" target="_blank" rel="noopener">'+(/proposal|program/.test(m.url) ? 'Voir le programme d\'observation' : 'Ouvrir l\'archive')+'<em>'+esc(host(m.url))+'</em></a></div></details></div>';
+      '<div class="lnks"><a class="lnk" href="'+esc(m.url)+'" target="_blank" rel="noopener">'+(m.press ? 'Voir la page de l\'image' : /proposal|program/.test(m.url) ? 'Voir le programme d\'observation' : 'Ouvrir l\'archive')+'<em>'+esc(host(m.url))+'</em></a></div></details></div>';
   }
   /* un instrument peut avoir plusieurs produits : clés « obs/inst:image », « obs/inst:spectre », puis « obs/inst » */
   function real(tid, iid){

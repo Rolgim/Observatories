@@ -159,9 +159,10 @@ var MISSION = {
       ['Pointage','Pointing',"Six roues de réaction de 20 kg, à fort couple pour passer vite d\'un champ à l\'autre ; centrale inertielle de quatre gyroscopes en pyramide.","Six 20 kg reaction wheels, with high torque to slew quickly between fields; inertial reference unit of four gyroscopes in a pyramid.",'ntrs'],
       ['Avionique','Avionics',"Six panneaux qui portent ordinateurs, mémoire de 9 To, énergie, communications et pointage, et rayonnent leur chaleur vers l\'espace.","Six panels carrying computers, the 9 TB recorder, power, communications and pointing, and radiating their heat to space.",'ntrs']
     ],
-    checked:'2026-11-16',
+    checked:'2026-12-10',
     refs:{
-      tl:{ t:'History of the Roman Mission', p:'NASA', u:'https://science.nasa.gov/mission/roman-space-telescope/timeline' }
+      tl:{ t:'History of the Roman Mission', p:'NASA', u:'https://science.nasa.gov/mission/roman-space-telescope/timeline' },
+      ero:{ t:'NASA Releases First Images from Nancy Grace Roman Space Telescope', p:'NASA', u:'https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/' }
     },
     intro:["Roman est piloté depuis le centre Goddard de la NASA. Le STScI, à Baltimore, planifie les observations, traite les images du grand champ et les archive avec l'ESA ; le centre de support scientifique, que l'IPAC exploite avec le Laboratoire d'astrophysique de Marseille, s'occupe du coronographe.",
            "Roman is operated from NASA Goddard. STScI in Baltimore plans the observations, processes the wide-field images and archives them, with ESA; the Science Support Center, run by IPAC with the Laboratoire d'Astrophysique de Marseille, handles the coronagraph."],
@@ -171,7 +172,8 @@ var MISSION = {
       ['7 nov. 2024','7 Nov 2024','Livraison du télescope','Telescope delivered',"Dernière grande livraison : l'ensemble optique arrive au centre Goddard.","Last major delivery: the optical telescope assembly arrives at Goddard.",'tl'],
       ['12 déc. 2024 – 8 janv. 2025','12 Dec 2024 – 8 Jan 2025','Assemblage','Integration',"Télescope et instruments sont montés sur leur structure porteuse, puis l'ensemble est fixé au module de service.","Telescope and instruments are mounted on their carrier, then the payload is joined to the spacecraft.",'tl'],
       ['4 déc. 2025','4 Dec 2025','Observatoire terminé','Observatory complete',"Fin de la construction ; viennent ensuite les essais acoustiques, de vibration et de déploiement.","Construction is complete; acoustic, vibration and deployment tests follow.",'tl'],
-      ['30 août 2026','30 Aug 2026','Lancement','Launch',"Falcon Heavy depuis Kennedy. Panneaux solaires et pare-soleil inférieur se déploient 83 minutes après le décollage ; les premières images publiques sont visées début 2027.","Falcon Heavy from Kennedy. The solar panels and lower sunshade deploy 83 minutes after liftoff; first public images are targeted for early 2027.",'launch']
+      ['30 août 2026','30 Aug 2026','Lancement','Launch',"Falcon Heavy depuis Kennedy. Panneaux solaires et pare-soleil inférieur se déploient 83 minutes après le décollage.","Falcon Heavy from Kennedy. The solar panels and lower sunshade deploy 83 minutes after liftoff.",'launch'],
+      ['7 déc. 2026','7 Dec 2026','Premières images','First images',"La NASA publie sept premières vues, plus tôt que le début 2027 annoncé : six images du grand champ (nébuleuses de la Carène et d'Orion, centre de la Galaxie, Grand Nuage de Magellan, galaxie Fornax A, amas Abell 3128) et une démonstration du coronographe sur l'étoile Beta Carinae.","NASA releases seven first views, earlier than the announced early 2027: six wide-field images (Carina and Orion nebulae, Galactic centre, Large Magellanic Cloud, the galaxy Fornax A, the cluster Abell 3128) and a coronagraph demonstration on the star Beta Carinae.",'ero']
     ],
     ops:[
       ['Pilotage','Flight operations','NASA Goddard (centre des opérations de la mission)','NASA Goddard (Mission Operations Center)','gs'],

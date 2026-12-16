@@ -24,7 +24,7 @@ var HomeUI = (function(){
   };
   var NOMAP = {
     cheops:['Pointe une étoile à la fois ; pas de table de pointés publique interrogée ici.', 'Points at one star at a time; no public pointing table queried here.'],
-    roman:['Lancé en 2026 : pas encore de données publiques.', 'Launched in 2026: no public data yet.']
+    roman:['Lancé en 2026, premières images publiées le 7 décembre 2026 ; pas encore de table de pointés publique interrogée ici.', 'Launched in 2026, first images released on 7 December 2026; no public pointing table queried here yet.']
   };
   /* Kepler : champ de 16,1° de diamètre (fiche, Kepler Instrument Handbook) ; centre RA 19 h 22 min 40 s, Dec +44° 30′ (même document) */
   var KEPLER = { ra:290.667, dec:44.5, r:8.05 };

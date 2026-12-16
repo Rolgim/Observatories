@@ -35,7 +35,7 @@ var Orbits = (function(){
     roman:{ sum:'Roman rejoint lui aussi L2, à 1,5 million de km, sur une orbite de halo parcourue en six mois environ. Lancé le 30 août 2026, il a fait le trajet en trois mois environ : la trajectoire ci-dessous part de sa première semaine de vol.',
       notes:['Comme Webb et Euclid, Roman garde le Soleil, la Terre et la Lune du même côté : son pare-soleil à panneaux solaires reste tourné vers eux.',
              'L\'éloignement permet de longues séries d\'observations sans interruption, indispensables pour suivre pendant des semaines les mêmes étoiles du bulbe galactique.',
-             'Ses premières images publiques sont attendues début 2027.'],
+             'Ses premières images ont été publiées le 7 décembre 2026.'],
       noTraj:'La trajectoire réelle de Roman s\'affichera ici dès que les éphémérides de JPL Horizons seront récupérées par la mise à jour quotidienne des données du site. En attendant, la carte du ciel observable montre déjà la partie du ciel qu\'il peut viser.' },
     xmm:{ belts:true, heoCap:'Terre, orbite et orbite de la Lune à la même échelle. Dernière orbite complète, positions réelles (éphémérides JPL Horizons) dans un repère géocentrique fixe, vu du nord de l\'écliptique.',
       sum:'XMM-Newton parcourt en 48 heures une orbite très allongée. Au lancement, elle allait d\'environ 7 000 à 114 000 km d\'altitude, inclinée de 40° (ESA) ; elle s\'est déformée depuis, comme le montre la trajectoire réelle.',

@@ -573,17 +573,18 @@ var INST_DATA = (function(){
 
   /* ------------------------------------------------------------- ROMAN */
   roman: {
-    checked:'2026-11-16',
+    checked:'2026-12-10',
     refs:{
       wfi:{ t:"Roman WFI Technical (performances, v1.4, mars 2026)", p:"NASA Goddard", u:"https://roman.gsfc.nasa.gov/science/WFI_technical.html" },
       ot:{ t:"Roman Observatory Technical Overview", p:"NASA Goddard", u:"https://roman.gsfc.nasa.gov/science/observatory_technical.html" },
       ntrs:{ t:"Nancy Grace Roman Space Telescope: Observatory Implementation and Challenges (2021)", p:"NASA NTRS", u:"https://ntrs.nasa.gov/api/citations/20210021677/downloads/NGRST%20Observatory%20Implementation%20and%20Challenges.pdf" },
       esa:{ t:"Roman factsheet", p:"ESA", u:"https://esa.int/Science_Exploration/Space_Science/Roman_factsheet" },
       stobs:{ t:"Roman, Observatory Overview", p:"STScI", u:"https://www.stsci.edu/roman/observatory" },
-      data:{ t:"Roman: Delivering Data That Unlocks Discovery (newsletter, 2026)", p:"STScI", u:"https://www.stsci.edu/contents/newsletters/2026-volume-43-issue-01/roman-delivering-data-that-unlocks-discovery" }
+      data:{ t:"Roman: Delivering Data That Unlocks Discovery (newsletter, 2026)", p:"STScI", u:"https://www.stsci.edu/contents/newsletters/2026-volume-43-issue-01/roman-delivering-data-that-unlocks-discovery" },
+      ero:{ t:"NASA Releases First Images from Nancy Grace Roman Space Telescope (2026)", p:"NASA", u:"https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/" }
     },
     axis: { min:0.38, max:2.4 },
-    summary: "Deux instruments derrière un télescope de 2,4 m : une caméra grand champ en proche infrarouge (WFI), qui fait aussi de la spectroscopie sans fente, et un coronographe de démonstration. Roman a été lancé le 30 août 2026 ; aucune donnée scientifique n'est encore publique, les premières images étant attendues début 2027. Toutes les données seront publiques dès leur traitement.",
+    summary: "Deux instruments derrière un télescope de 2,4 m : une caméra grand champ en proche infrarouge (WFI), qui fait aussi de la spectroscopie sans fente, et un coronographe de démonstration. Roman a été lancé le 30 août 2026 ; ses premières images ont été publiées le 7 décembre 2026, plus tôt que le début 2027 annoncé. Toutes les données seront publiques dès leur traitement.",
     archives: [
       { label:"MAST, archive de Roman", url:"https://archive.stsci.edu/missions-and-data/roman", desc:"Archive officielle des produits du télescope (images, spectres, catalogues), au STScI." },
       { label:"RomanDocs (STScI)", url:"https://roman-docs.stsci.edu/", desc:"Documentation des instruments, des relevés et des produits de données." },
@@ -624,7 +625,7 @@ var INST_DATA = (function(){
           ["Niveau 4 (L4)","catalogues de sources par filtre"],
           ["Niveau 5 (L5)","produits contribués par la communauté"]
         ],
-        example:{ real:false, title:"Niveaux de produits prévus pour le WFI", caption:"Hiérarchie annoncée par le STScI ; aucun produit scientifique n'est encore publié.", text:
+        example:{ real:false, title:"Niveaux de produits prévus pour le WFI", caption:"Hiérarchie annoncée par le STScI. Les images de première lumière ci-dessous sont des compositions en couleurs faites pour le public, pas des produits de ces niveaux.", text:
 "L1  rampes du détecteur (lectures successives, non calibrées)\n" +
 "L2  image calibrée d'une pose      → chaîne RomanCal du STScI\n" +
 "L3  combinaison d'une visite\n" +
